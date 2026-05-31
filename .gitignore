@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+.env*
+*.log
+*.tsbuildinfo
+vercel
+.vercel
+desktop-check.png
+mobile-check.png
